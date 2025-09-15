@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+img {
+  width: 500px;
+}
+nav {
+  display: flex;
+  justify-content: space-around;
+}
+ul {
+  display: flex;
+  gap: 12px;
+}
+li {
+  list-style: none;
+  font-size: 18px;
+  color: #e5e7eb;
+}
+.sec-1 {
+  background-color: #1f2937;
+}
+.sec-1 p {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+nav > p {
+  font-size: 24px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+.upper-content h1 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+.upper-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding: 80px;
+}
+button {
+  background-color: #3882f6;
+  color: white;
+  padding: 8px 32px;
+  border-radius: 8px;
+  border: none;
+}
+
+.card img {
+  border: 2px solid purple;
+}
+.card img {
+  padding: 5px;
+  margin: 5px;
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+}
+.card p {
+  width: 200px;
+}
+.img-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+}
+
+.info {
+  text-align: center;
+  padding: 50px;
+}
+.info h1 {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+}
+.quote {
+  background-color: #e5e7eb;
+  border-left: 5px solid #ccc;
+  padding: 20px;
+  margin: 20px 0;
+  font-family: Roboto;
+  padding: 50px;
+}
+
+blockquote {
+  margin: 0;
+  max-width: 800px;
+  margin: 0 150px;
+}
+
+blockquote p {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+}
+
+blockquote div {
+  text-align: right;
+  margin-top: 15px;
+  color: #1f2937;
+  font-weight: bold;
+}
+blockquote footer cite {
+  font-style: normal;
+  font-weight: bold;
+}
+
+.card-1 {
+  background-color: #3882f6;
+  color: white;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 100px 150px;
+  padding: 10px 20px;
+  border: 2px solid white;
+  border-radius: 10px;
+}
+.card-1 button {
+  border: 2px solid white;
+  padding: 10px auto;
+}
+.call {
+  font-weight: bold;
+  font-size: 24px;
+  margin-bottom: 0;
+  padding-top: 5px;
+}
+.call-2 {
+  margin-top: 0;
+  padding-bottom: 15px;
+}
+
+footer {
+  background-color: #1f2937;
+  text-align: center;
+  color: white;
+  padding: 30px;
+}
